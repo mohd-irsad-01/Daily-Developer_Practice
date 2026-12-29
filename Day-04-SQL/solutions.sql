@@ -1,0 +1,7 @@
+SELECT DEPTNO,
+       MAX(SAL) AS maximum_salary
+FROM EMP 
+WHERE SAL > 2000
+GROUP BY DEPTNO
+HAVING MAX(SAL) > 3000
+ORDER BY maximum_salary DESC;
